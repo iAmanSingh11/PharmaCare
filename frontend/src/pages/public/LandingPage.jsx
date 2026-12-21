@@ -94,7 +94,7 @@ const LandingPage = () => {
             </div>
             <div className="card">
               <div className="flex items-center justify-between border-b border-slate-100 pb-3">
-                <p className="font-semibold">Order #ORD10234</p>
+                <p className="font-semibold">Order #ORDee034</p>
                 <span className="rounded-full bg-emerald-100 px-3 py-1 text-xs font-medium text-emerald-700">Dispatched</span>
               </div>
               <div className="mt-4 space-y-3 text-sm">
@@ -136,7 +136,7 @@ const LandingPage = () => {
         <p className="mx-auto mt-4 max-w-2xl text-ink-500">
           PharmaCare started from a simple observation: most neighborhood pharmacies still track stock on paper
           and take orders over the phone. We connect verified local chemists to nearby customers with live
-          inventory, real-time order tracking, and the kind of tools a modern pharmacy business actually needs —
+          inventory, real-time order tracking, and the kind of tools a modern pharmacy business actually needs,
           without requiring a tech team to run it.
         </p>
       </section>
