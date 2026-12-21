@@ -8,9 +8,9 @@ const fadeUp = {
 };
 
 const STATS = [
-  { label: 'Partner Pharmacies', value: '1,200+' },
-  { label: 'Medicines Listed', value: '45,000+' },
-  { label: 'Orders Delivered', value: '2.3M+' },
+  { label: 'Partner Pharmacies', value: '1+' },
+  { label: 'Medicines Listed', value: '2+' },
+  { label: 'Orders Delivered', value: '0' },
   { label: 'Avg. Delivery Time', value: '18 min' },
 ];
 
