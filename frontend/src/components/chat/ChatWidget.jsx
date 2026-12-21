@@ -8,7 +8,7 @@ import ChatMessage from './ChatMessage';
 const WELCOME_MESSAGE = {
   role: 'assistant',
   content:
-    "Hi, I'm the PharmaCare Medical Assistant. Ask me about general health questions, medicines, first aid, or wellness tips. I can't diagnose conditions or replace a doctor — for emergencies, please call your local emergency number right away.",
+    "Hi, I'm Aman (PharmaCare Medical Assistant). Ask me about general health questions, medicines, first aid, or wellness tips. I can't diagnose conditions or replace a doctor. For emergencies, please dial 112.",
 };
 
 /*
