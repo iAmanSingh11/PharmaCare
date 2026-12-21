@@ -265,7 +265,7 @@ Frontend will start running
 
 
 
-# 📈 What I Learned
+# What I Learned
 
 Building PharmaCare helped me gain practical experience with full stack development beyond basic CRUD operations. Through this project, I learned how to:
 
@@ -285,4 +285,4 @@ This project also improved my understanding of writing modular backend code, org
 
 If you'd like to discuss the project or have any suggestions, feel free to connect with me.
 
-**Linkedin:** https://www.linkedin.com/in/iamansingh11
+Linkedin: https://www.linkedin.com/in/iamansingh11
