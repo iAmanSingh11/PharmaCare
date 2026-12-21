@@ -16,7 +16,7 @@ const STATS = [
 
 const FEATURES = [
   { icon: '📦', title: 'Live Inventory Sync', desc: 'Stock levels update instantly across every customer search the moment a pharmacist edits inventory.' },
-  { icon: '🔔', title: 'Real Time Notifications', desc: 'Order accepted, dispatched, delivered — both sides stay in sync without refreshing a page.' },
+  { icon: '🔔', title: 'Real Time Notifications', desc: 'Order accepted, dispatched, delivered, both sides stay in sync without refreshing a page.' },
   { icon: '📍', title: 'Nearby Pharmacy Search', desc: 'Find in-stock medicines at pharmacies near you, with live distance and directions.' },
   { icon: '📊', title: 'Sales & Stock Analytics', desc: 'Pharmacists get revenue trends, low-stock alerts, and expiry tracking out of the box.' },
   { icon: '🧾', title: 'Digital Health Records', desc: 'Customers keep a running history of past orders and prescriptions in one place.' },
@@ -39,7 +39,7 @@ const TESTIMONIALS = [
 const FAQS = [
   { q: 'Is PharmaCare free for pharmacies to join?', a: 'Yes, listing your pharmacy and managing inventory is free during the current rollout.' },
   { q: 'How fast is delivery?', a: 'Most orders from nearby pharmacies are delivered within 15\u201330 minutes, depending on distance and availability.' },
-  { q: 'Can I order prescription medicines?', a: 'Yes — prescription items are flagged and require a valid upload during checkout.' },
+  { q: 'Can I order prescription medicines?', a: 'Yes, prescription items are flagged and require a valid upload during checkout.' },
   { q: 'Is my health data private?', a: 'Your order and prescription history is only visible to you and the pharmacy that fulfilled the order.' },
 ];
 
