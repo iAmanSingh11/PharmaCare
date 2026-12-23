@@ -172,7 +172,10 @@ const logout = asyncHandler(async (req, res) => {
     await User.updateOne({ refreshTokens: token }, { $pull: { refreshTokens: token } });
   }
 
-  res.clearCookie(REFRESH_COOKIE_NAME, { path: '/api/auth' });
+  res.clearCookie(
+  REFRESH_COOKIE_NAME,
+  getRefreshCookieOptions()
+);
   res.status(200).json({ success: true, message: 'Logged out successfully' });
 });
 
