@@ -24,10 +24,10 @@ const THIRTY_DAYS_MS = 30 * 24 * 60 * 60 * 1000;
  */
 const getRefreshCookieOptions = (rememberMe = false) => ({
   httpOnly: true,
-  secure: process.env.COOKIE_SECURE === 'true',
-  sameSite: 'lax',
+  secure: process.env.NODE_ENV === 'production',
+  sameSite: process.env.NODE_ENV === 'production' ? 'none' : 'lax',
   path: '/api/auth',
-  ...(rememberMe ? { maxAge: THIRTY_DAYS_MS } : {}), // omit maxAge => browser session cookie
+  ...(rememberMe ? { maxAge: THIRTY_DAYS_MS } : {}),
 });
 
 const refreshCookieOptions = getRefreshCookieOptions(true); // default export kept for /refresh rotation
